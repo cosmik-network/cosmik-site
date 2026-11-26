@@ -1,5 +1,5 @@
 import { Container, Stack, Title, Text } from "@mantine/core";
-import Events from "@/app/content/home/events.mdx";
+import EventsList from "@/components/contentDisplay/eventsList/EventsList";
 
 export default function Page() {
   return (
@@ -11,7 +11,7 @@ export default function Page() {
           </Title>
         </Stack>
 
-        <Events />
+        <EventsList />
       </Stack>
     </Container>
   );

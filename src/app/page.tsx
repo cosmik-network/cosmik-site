@@ -5,7 +5,7 @@ import SupportersContainer from "@/containers/supportersContainer/SupportersCont
 import ValuesContainer from "@/containers/valuesContainer/ValuesContainer";
 import { getContents } from "@/lib/utils/markdown";
 import { Container, Image, Stack, Title } from "@mantine/core";
-import Events from "@/app/content/home/events.mdx";
+import EventsList from "@/components/contentDisplay/eventsList/EventsList";
 
 export default function Page() {
   const contents = getContents("home");
@@ -39,7 +39,7 @@ export default function Page() {
         <Stack id="events" align="center">
           <Title order={2}>Events</Title>
           <Container size={"xs"}>
-            <Events />
+            <EventsList />
           </Container>
         </Stack>
 
